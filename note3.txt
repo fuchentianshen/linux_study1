@@ -1,0 +1,11 @@
+note2.txt
+note.txt
+passwd
+test
+总计 24
+drwxr-xr-x  3 wuhan wuhan 4096 11月  7 15:33 ./
+drwxr-x--- 14 wuhan wuhan 4096 11月  7 14:27 ../
+-rw-rw-r--  1 wuhan wuhan   22 11月  7 15:31 note2.txt
+-rw-rw-r--  1 wuhan wuhan   31 11月  7 15:33 note.txt
+-rw-r--r--  1 wuhan wuhan 2933 11月  7 15:28 passwd
+drwxrwxr-x  4 wuhan wuhan 4096 11月  7 14:29 test/
